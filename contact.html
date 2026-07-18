@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Pro-Communications</title>
+<meta name="description" content="Contactez Pro-Communications à Libreville et Port-Gentil pour parler de votre projet de communication digitale et vidéo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="brand"><img src="media/logo.png" alt="Pro-Communications port-gentil"></a>
+      <div class="navlinks">
+        <a href="index.html">Accueil</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="podcast.html">Podcast</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <a href="contact.html" class="nav-cta">Parlons-en</a>
+      <button class="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu">
+      <a href="index.html">Accueil</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="podcast.html">Podcast</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Accueil</a> / Contact</div>
+    <span class="eyebrow">Discutons</span>
+    <h1>Parlons de <span>votre projet.</span></h1>
+    <p class="lede">Une question, un devis, une idée à cadrer — écrivez-nous ou appelez directement. On revient vers vous rapidement.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-card">
+
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#02366F" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.4 2.1L8 9.7a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg></div>
+          <div>
+            <div class="label">Téléphone</div>
+            <div class="val"><a href="tel:+241062765237">062.765.237</a> / <a href="tel:+241077482667">077.482.667</a></div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#537403" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg></div>
+          <div>
+            <div class="label">Email</div>
+            <div class="val"><a href="mailto:pro2communcation@gmail.com">pro2communcation@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1972AA" stroke-width="1.8"><path d="M18 8a6 6 0 10-12 0c0 4.5 6 12 6 12s6-7.5 6-12z"/><circle cx="12" cy="8" r="2.4"/></svg></div>
+          <div>
+            <div class="label">Zone d'intervention</div>
+            <div class="val">Libreville / Port-Gentil</div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#02366F" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M8 2v4M16 2v4"/></svg></div>
+          <div>
+            <div class="label">Réseaux</div>
+            <div class="val">Facebook &amp; Instagram — @pro_communications_</div>
+          </div>
+        </div>
+
+        <div class="locations">
+          <div class="loc-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>Libreville</div>
+          <div class="loc-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>Port-Gentil</div>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <h3>Envoyez-nous un message</h3>
+        <p>Décrivez votre projet en quelques mots, on vous recontacte rapidement.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); window.location.href='mailto:pro2communcation@gmail.com?subject=' + encodeURIComponent('Nouveau projet — ' + document.getElementById('cf-name').value) + '&body=' + encodeURIComponent(document.getElementById('cf-message').value + '\n\nContact : ' + document.getElementById('cf-contact').value);">
+          <div class="form-row">
+            <label for="cf-name">Nom</label>
+            <input type="text" id="cf-name" name="name" placeholder="Votre nom" required style="background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.25);">
+          </div>
+          <div class="form-row">
+            <label for="cf-contact">Téléphone ou email</label>
+            <input type="text" id="cf-contact" name="contact" placeholder="Comment vous joindre" required style="background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.25);">
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Votre projet</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Quelques mots sur votre besoin" required style="background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.25);"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="border:none; cursor:pointer;">Envoyer le message</button>
+          <p class="form-note" style="color:rgba(255,255,255,0.6);">Ce formulaire ouvre votre application mail avec le message pré-rempli.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="media/logo.png" alt="Pro-Communications" class="footer-logo">
+        </div>
+        <p class="tagline">L'art de communiquer autrement</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <div class="flinks">
+          <a href="services.html">Services</a>
+          <a href="realisations.html">Réalisations</a>
+          <a href="a-propos.html">À propos</a>
+          <a href="methode.html">Méthode</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="flinks">
+          <a href="tel:+241062765237">062.765.237</a>
+          <a href="mailto:pro2communcation@gmail.com">pro2communcation@gmail.com</a>
+          <span>Libreville / Port-Gentil</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-row">
+      <span class="copyright">© 2026 Pro-Communications — Tous droits réservés</span>
+      <span class="copyright">pro_communications_</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
